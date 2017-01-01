@@ -1,0 +1,2 @@
+Welcome to the BinaryTreeOperations wiki!
+Here I will provide Problem statement for each function I make for the class as well approach to how I conquer it. Along with its Complexity and basic functionality
